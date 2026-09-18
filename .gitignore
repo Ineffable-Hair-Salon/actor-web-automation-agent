@@ -1,0 +1,4 @@
+.aider*
+node_modules
+.bash_history
+.zsh_history
