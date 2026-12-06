@@ -63,7 +63,6 @@ setopt interactivecomments
 
 # opencode
 export PATH=/Users/ricardo/.opencode/bin:$PATH
-export GOOGLE_CLOUD_PROJECT="holixtica"
 export GOOGLE_CLOUD_LOCATION="us-central1"
 export VERTEX_LOCATION="us-central1"
 
@@ -79,3 +78,12 @@ fpath=(/Users/ricardo/.docker/completions $fpath)
 autoload -Uz compinit
 (( ${+_comps[docker]} )) || compinit
 # End of Docker CLI completions
+export AGY_ADC_AUTH=true
+export GOOGLE_CLOUD_LOCATION=global
+consult() { python3 ~/library/adapter.py consult "$@"; }
+export GAMCFGDIR="$HOME/GAMConfig"
+alias gam="$HOME/bin/gam7/gam"
+export GAMCFGDIR="$HOME/GAMConfig"
+alias gam="$HOME/bin/gam7/gam"
+
+alias gam="/Users/ricardo/bin/gam7/gam"
