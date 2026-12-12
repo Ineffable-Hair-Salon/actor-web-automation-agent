@@ -87,3 +87,4 @@ export GAMCFGDIR="$HOME/GAMConfig"
 alias gam="$HOME/bin/gam7/gam"
 
 alias gam="/Users/ricardo/bin/gam7/gam"
+export AGY_ADC_AUTH=1
